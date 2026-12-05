@@ -1,8 +1,8 @@
 [tools]
 go = "latest"
-node = "latest"
+golangci-lint = "latest"
 python = "latest"
 terraform = "latest"
-golangci-lint = "latest"
-"npm:npm-check-updates" = "latest"
+node = "latest"
 pnpm = "latest"
+"npm:npm-check-updates" = "latest"
