@@ -1,5 +1,5 @@
 {
-	"theme": "Ayu Dark",
+ "theme": "Ayu Dark",
 
 	// レイアウト
 	"project_panel": {
@@ -14,7 +14,9 @@
 	"cli_default_open_behavior": "new_window",
 
 	// フォーマッターの設定
-	"format_on_save": "on",
+	"format_on_save": "off",
+	"ensure_final_newline_on_save": false,
+	"remove_trailing_whitespace_on_save": false,
 	"languages": {
 		"Angular": { "formatter": { "language_server": { "name": "oxfmt" } } },
 		"Astro": { "formatter": [{ "language_server": { "name": "oxfmt" } }, { "code_action": "source.fixAll.oxc" }] },
